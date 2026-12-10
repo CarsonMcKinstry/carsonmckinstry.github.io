@@ -10,6 +10,7 @@ export default defineConfig({
 	integrations: [
 		react()
 	],
+	site: "https://carsonmckinstry.github.io",
 	vite: {
 		plugins: [
 			tailwindcss(),
