@@ -19,21 +19,19 @@ const someProps = {
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <style>
-      html,
-      body {
-        font-family: system-ui;
-        margin: 0;
-      }
-      body {
-        padding: 2rem;
+      body,
+      html {
+        height: 100%;
+        width: 100%;
       }
     </style>
   </head>
   <body>
-    <main>
-      <Counter {...someProps} client:visible>
-        <h1>Hello, React!</h1>
-      </Counter>
+    <main class="h-full w-full flex items-center justify-center">
+      <div class="text-center">
+        <h1 class="text-3xl">Hi, there! I'm Carson</h1>
+        <p>I'm working on updating things here. Come back later.</p>
+      </div>
     </main>
   </body>
 </html>
