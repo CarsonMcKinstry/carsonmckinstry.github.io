@@ -1,11 +1,10 @@
 ---
 import "../styles/globals.css";
-// Component Imports
-import Counter from "../components/Counter";
+import { FullPage } from "@/components/FullPage/FullPage";
+import { Button } from "@/components/Button/Button";
+import { ChevronDown } from "lucide-react";
 
-const someProps = {
-  count: 0,
-};
+function scrollTo(id: string) {}
 
 // Full Astro Component Syntax:
 // https://docs.astro.build/basics/astro-components/
@@ -27,11 +26,20 @@ const someProps = {
     </style>
   </head>
   <body>
-    <main class="h-full w-full flex items-center justify-center">
-      <div class="text-center">
-        <h1 class="text-3xl">Hi, there! I'm Carson</h1>
-        <p>I'm working on updating things here. Come back later.</p>
-      </div>
+    <main class="h-full w-full">
+      <FullPage className="flex flex-col items-center">
+        <div class="text-center flex-1 flex flex-col justify-center items-center">
+          <h1 class="text-3xl">Hi, there! I'm Carson</h1>
+          <p>I'm working on updating things here. Come back later.</p>
+        </div>
+        <div class="p-4">
+          <a href="#bio">
+            <ChevronDown className="h-16 w-16 better-bounce" />
+            <span class="sr-only">Scroll down</span>
+          </a>
+        </div>
+      </FullPage>
+      <article id="bio" class="min-h-dvh"></article>
     </main>
   </body>
 </html>
