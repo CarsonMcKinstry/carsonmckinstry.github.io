@@ -1,16 +1,13 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import "./animations.css";
 
-@keyframes bounce {
-  from {
-    transform: translateY(-25%)
-  }
-
-  to {
-    transform: translateY(100%)
-  }
+body,
+html {
+  height: 100%;
+  width: 100%;
 }
 
-.better-bounce {
-  animation: bounce .6s;
-  animation-iteration-count: infinite;
+html {
+  scroll-behavior: smooth;
 }

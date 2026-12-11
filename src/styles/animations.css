@@ -1,0 +1,14 @@
+@keyframes bounce {
+  from {
+    transform: translateY(-25%)
+  }
+
+  to {
+    transform: translateY(100%)
+  }
+}
+
+.better-bounce {
+  animation: bounce .6s;
+  animation-iteration-count: infinite;
+}

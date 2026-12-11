@@ -1,10 +1,9 @@
 ---
 import "../styles/globals.css";
 import { FullPage } from "@/components/FullPage/FullPage";
-import { Button } from "@/components/Button/Button";
+import { HomePageArticle } from "@/components/HomePageArticle/HomePageArticle";
 import { ChevronDown } from "lucide-react";
-
-function scrollTo(id: string) {}
+import { ContentRow } from "@/components/ContentRow/ContentRow";
 
 // Full Astro Component Syntax:
 // https://docs.astro.build/basics/astro-components/
@@ -17,13 +16,6 @@ function scrollTo(id: string) {}
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
-    <style>
-      body,
-      html {
-        height: 100%;
-        width: 100%;
-      }
-    </style>
   </head>
   <body>
     <main class="h-full w-full">
@@ -39,7 +31,63 @@ function scrollTo(id: string) {}
           </a>
         </div>
       </FullPage>
-      <article id="bio" class="min-h-dvh"></article>
+      <div class="flex flex-col justify-start items-center">
+        <div class="max-w-6xl">
+          <header class="top-0 sticky w-full p-8 z-10 flex justify-end"></header>
+          <HomePageArticle id="bio">
+            <ContentRow>
+              <img
+                src="https://placehold.co/400"
+                class="w-full max-h-96 aspect-square"
+              />
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
+                auctor tincidunt nunc at faucibus. Suspendisse potenti. Fusce
+                ullamcorper libero diam, sit amet euismod justo commodo in. Nunc
+                eu finibus justo. Ut sodales at velit sit amet eleifend. Aliquam
+                egestas suscipit mi. Integer nec lorem et dui pulvinar rutrum et
+                sed augue. Donec mollis purus non ipsum egestas consequat.
+                Mauris augue metus, tempor a ligula et, euismod feugiat massa.
+                In ornare lacus non pulvinar sagittis. Aenean at hendrerit diam.
+                Curabitur consectetur ultricies risus, sit amet ullamcorper diam
+                sagittis a. Cras ultricies condimentum turpis ut ullamcorper.
+                Quisque sagittis orci justo, non rutrum libero semper et.
+                Aliquam efficitur nulla justo, id posuere ex efficitur et. Nunc
+                sit amet ultricies lectus, ut tincidunt arcu.
+              </p>
+            </ContentRow>
+          </HomePageArticle>
+          <HomePageArticle id="work-history">
+            <h2>Work History</h2>
+            <ContentRow reverse>
+              <img
+                src="https://placehold.co/400?text=carousel"
+                class="w-full max-h-96 aspect-square"
+              />
+              <div>
+                <h3>Senior Software Engineer — Spotify</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Nullam auctor tincidunt nunc at faucibus. Suspendisse potenti.
+                  Fusce ullamcorper libero diam, sit amet euismod justo commodo
+                  in. Nunc eu finibus justo. Ut sodales at velit sit amet
+                  eleifend. Aliquam egestas suscipit mi. Integer nec lorem et
+                  dui pulvinar rutrum et sed augue. Donec mollis purus non ipsum
+                  egestas consequat. Mauris augue metus, tempor a ligula et,
+                  euismod feugiat massa. In ornare lacus non pulvinar sagittis.
+                  Aenean at hendrerit diam. Curabitur consectetur ultricies
+                  risus, sit amet ullamcorper diam sagittis a. Cras ultricies
+                  condimentum turpis ut ullamcorper. Quisque sagittis orci
+                  justo, non rutrum libero semper et. Aliquam efficitur nulla
+                  justo, id posuere ex efficitur et. Nunc sit amet ultricies
+                  lectus, ut tincidunt arcu.
+                </p>
+              </div>
+            </ContentRow>
+          </HomePageArticle>
+          <article id="game-dev"></article>
+        </div>
+      </div>
     </main>
   </body>
 </html>
