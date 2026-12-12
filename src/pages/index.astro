@@ -1,16 +1,9 @@
 ---
 import "../styles/globals.css";
-import { FullPage } from "@/components/FullPage/FullPage";
-import { HomePageArticle } from "@/components/HomePageArticle/HomePageArticle";
-import { ChevronDown } from "lucide-react";
-import { ContentRow } from "@/components/ContentRow/ContentRow";
-
-import jobHistory from "@/data/job-history.json";
-
-// Full Astro Component Syntax:
-// https://docs.astro.build/basics/astro-components/
+import { ExternalLinkIcon } from "lucide-react";
 ---
 
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -20,89 +13,120 @@ import jobHistory from "@/data/job-history.json";
     <link rel="icon" href="/favicon.ico" />
   </head>
   <body>
-    <main class="h-full w-full">
-      <FullPage className="flex flex-col items-center">
-        <div class="text-center flex-1 flex flex-col justify-center items-center">
-          <h1 class="text-3xl">Hi, there! I'm Carson</h1>
-          <p>I'm working on updating things here. Come back later.</p>
-        </div>
-        <div class="p-4">
-          <a href="#bio">
-            <ChevronDown className="h-16 w-16 better-bounce" />
-            <span class="sr-only">Scroll down</span>
-          </a>
-        </div>
-      </FullPage>
-      <div class="flex flex-col justify-start items-center">
-        <div class="max-w-6xl">
-          <header class="top-0 sticky w-full p-8 z-10 flex justify-end"></header>
-          <HomePageArticle id="bio">
-            <ContentRow>
-              <img
-                src="https://placehold.co/400"
-                class="w-full max-h-96 aspect-square"
-              />
-              <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
-                auctor tincidunt nunc at faucibus. Suspendisse potenti. Fusce
-                ullamcorper libero diam, sit amet euismod justo commodo in. Nunc
-                eu finibus justo. Ut sodales at velit sit amet eleifend. Aliquam
-                egestas suscipit mi. Integer nec lorem et dui pulvinar rutrum et
-                sed augue. Donec mollis purus non ipsum egestas consequat.
-                Mauris augue metus, tempor a ligula et, euismod feugiat massa.
-                In ornare lacus non pulvinar sagittis. Aenean at hendrerit diam.
-                Curabitur consectetur ultricies risus, sit amet ullamcorper diam
-                sagittis a. Cras ultricies condimentum turpis ut ullamcorper.
-                Quisque sagittis orci justo, non rutrum libero semper et.
-                Aliquam efficitur nulla justo, id posuere ex efficitur et. Nunc
-                sit amet ultricies lectus, ut tincidunt arcu.
-              </p>
-            </ContentRow>
-          </HomePageArticle>
-          <HomePageArticle id="work-history">
-            <h2>Work History</h2>
-            <ContentRow reverse>
-              <img
-                src="https://placehold.co/400?text=carousel"
-                class="w-full max-h-96 aspect-square"
-              />
-              <div>
-                <h3>Senior Software Engineer — Spotify</h3>
-                <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                  Nullam auctor tincidunt nunc at faucibus. Suspendisse potenti.
-                  Fusce ullamcorper libero diam, sit amet euismod justo commodo
-                  in. Nunc eu finibus justo. Ut sodales at velit sit amet
-                  eleifend. Aliquam egestas suscipit mi. Integer nec lorem et
-                  dui pulvinar rutrum et sed augue. Donec mollis purus non ipsum
-                  egestas consequat. Mauris augue metus, tempor a ligula et,
-                  euismod feugiat massa. In ornare lacus non pulvinar sagittis.
-                  Aenean at hendrerit diam. Curabitur consectetur ultricies
-                  risus, sit amet ullamcorper diam sagittis a. Cras ultricies
-                  condimentum turpis ut ullamcorper. Quisque sagittis orci
-                  justo, non rutrum libero semper et. Aliquam efficitur nulla
-                  justo, id posuere ex efficitur et. Nunc sit amet ultricies
-                  lectus, ut tincidunt arcu.
-                </p>
-              </div>
-            </ContentRow>
-            {jobHistory.map((line) => (
-              <ContentRow>
-                <div>
-                  <h3 class="text-center">
-                    {line.title} - {line.company}
-                  </h3>
-                  <p class="text-center">
-                    {line.location} - {line.startDate} to {line.endDate}
-                  </p>
-                  <p>{line.description}</p>
-                </div>
-              </ContentRow>
-            ))}
-          </HomePageArticle>
-          <article id="game-dev"></article>
-        </div>
+    <header>
+      <a href="#projects">Projects</a>
+      <a>Resume</a>
+    </header>
+    <section>
+      <div>
+        <h1>
+          Hi there! <br /> I'm Carson
+        </h1>
+        <img src="portrait.jpg" alt="" />
       </div>
-    </main>
+      <p>
+        All-purpose software developer based in Germany. Working on everything
+        from the web to your controller.
+      </p>
+      <p>But between you and me, I've got more experience on the web.</p>
+    </section>
+    <section>
+      <h2>What I've been doing</h2>
+      <div>
+        <article>
+          <header>
+            <h3>Senior Engineer @ Spotify</h3>
+            <p>Web Experience</p>
+          </header>
+          <div>
+            <p>
+              For the last 5 years, I've been working at Spotify leading the
+              charge on Spotify Payouts, helping get tens of thousands of
+              independent creatives across 180+ markets paid.
+            </p>
+            <p>
+              React + Next.js +{" "}
+              <a target="_blank" href="https://spotify.github.io/apollo/">
+                Spotify Apollo
+              </a>{" "}
+              + gRPC
+            </p>
+          </div>
+        </article>
+        <img src="spotify-payouts.png" />
+      </div>
+      <article>
+        <video controls>
+          <source src="untitled-tactics.mp4" type="video/mp4" />
+        </video>
+        <header>
+          <h3>Untitled Tactical RPG</h3>
+          <p>Game Dev side project</p>
+        </header>
+        <div>
+          <p>
+            A turn-based, tactical RPG inspired by the GBA era of Fire Emblem.
+          </p>
+          <p>
+            Currently a work in progress. Come back later to give the play test
+            a try!
+          </p>
+          <p>Godot 4 + GDScript</p>
+        </div>
+      </article>
+      <article>
+        <header>
+          <h3>Game Jams</h3>
+        </header>
+        <section>
+          <img src="industrial-scale-thumbnail.png" alt="" />
+          <header>
+            <h4>Industrial Scale</h4>
+            <p>
+              <a href="https://itch.io/jam/kenney-jam-2026" target="_blank">
+                Kenny Jam 2026
+              </a>{" "}
+              Entry{" "}
+              <a
+                href="https://carsonmakesgames.itch.io/industrial-scale"
+                target="_blank"
+              >
+                <span class="sr-only">Play industrial scale on itch.io</span>
+                <ExternalLinkIcon />
+              </a>
+            </p>
+          </header>
+          <p>
+            Hop your way through an industrial landscape in this physics based
+            platformer. Stack crates on industrial sized scales to get to hard
+            to reach areas.
+          </p>
+          <p>Godot 4 + GDScript</p>
+        </section>
+        <section>
+          <img src="tower-defence-title-card.png" alt="" />
+          <header>
+            <h4>Untitled Tower Defence Game</h4>
+            <p>
+              Self Imposed Game Jam - May 2026{" "}
+              <a
+                href="https://carsonmakesgames.itch.io/untitled-tower-defense-game"
+                target="_blank"
+              >
+                <span class="sr-only">Play industrial scale on itch.io</span>
+                <ExternalLinkIcon />
+              </a>
+            </p>
+          </header>
+          <p>
+            A play on the genre "tower defense" where you defend a singular
+            tower from an onslaught of enemies. Just a small project I made to
+            challenge myself to see where I could get in just a week of work.
+          </p>
+          <p>Godot 4 + GDScript</p>
+        </section>
+      </article>
+    </section>
+    <footer>&copy; Carson McKinstry. All rights reserved.</footer>
   </body>
 </html>
