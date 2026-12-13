@@ -30,7 +30,7 @@ export const GameJamEntry = ({
       <div className="col-span-2 sm:col-span-1 space-y-3">
         <header className="py-3 space-y-1.5 sm:space-y-3 text-center sm:text-left">
           <h4 className="text-xl sm:text-2xl font-semibold"> {title}</h4>
-          <p className="text-lg text-slate-700 font-semibold">
+          <p className="text-lg text-slate-600 font-semibold">
             {gameJamLink ? (
               <>
                 <a href={gameJamLink} target="_blank">
@@ -41,7 +41,7 @@ export const GameJamEntry = ({
               <>{gameJamName}</>
             )}
           </p>
-          <p className="text-slate-700 font-semibold">
+          <p className="text-slate-600 font-semibold">
             <a
               href={playLink}
               target="_blank"

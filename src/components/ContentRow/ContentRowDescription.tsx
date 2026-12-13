@@ -20,7 +20,7 @@ export const ContentRowDescription = ({
     >
       <header className="py-3 space-y-1.5 sm:space-y-3 text-center">
         <h3 className="text-xl sm:text-2xl font-semibold">{title}</h3>
-        <p className="text-slate-700 font-semibold">{subTitle}</p>
+        <p className="text-slate-600 font-semibold">{subTitle}</p>
       </header>
       {children}
     </div>
