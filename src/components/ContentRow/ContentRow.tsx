@@ -9,7 +9,7 @@ export const ContentRow = ({ className, ...props }: ContentRowProps) => {
   return (
     <article
       className={cn(
-        "grid grid-cols-2 items-center sm:gap-6 py-6 sm:py-16",
+        "grid grid-cols-2 items-center gap-6 sm:gap-12 py-6 sm:py-16",
         className
       )}
       {...props}

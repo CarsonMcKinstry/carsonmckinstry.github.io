@@ -7,6 +7,7 @@ import {
 } from "@/components/ContentRow/ContentRow";
 import { GameJamEntry } from "@/components/GameJamEntry/GameJamEntry";
 import { TechRow } from "@/components/TechRow/TechRow";
+import { SectionHeader } from "@/components/SectionHeader/SectionHeader";
 ---
 
 <!doctype html>
@@ -37,7 +38,7 @@ import { TechRow } from "@/components/TechRow/TechRow";
             <img src="portrait-background-removed.png" alt="" class="" />
           </div>
         </div>
-        <div class="text-center">
+        <div class="text-center space-y-6">
           <p class="text-lg">
             Software developer based in Germany. <br /> Working on everything
             from the web to your controller.
@@ -49,13 +50,19 @@ import { TechRow } from "@/components/TechRow/TechRow";
       </section>
     </div>
     <div class="flex flex-col items-center">
-      <section
-        id="projects"
-        class="p-6 sm:max-w-2/3 py-24 sm:py-36 space-y-6 contain"
-      >
-        <a href="#projects">
-          <h2 class="text-center font-bold text-4xl">What I've been up to</h2>
-        </a>
+      <section id="projects" class="p-6 sm:max-w-2/3 py-16 sm:py-24 contain">
+        <SectionHeader
+          title="What I've been up to"
+          titleLevel="h2"
+          sectionAnchor="#projects"
+        >
+          A small collection of what I've been working on recently. If you're
+          looking for my full work history, head on over to my{" "}
+          <a href="/resume" class="text-green-700 font-bold">
+            resume
+          </a>
+          .
+        </SectionHeader>
         <ContentRow>
           <ContentRowContent>
             <img src="spotify-payouts.png" />
@@ -64,20 +71,18 @@ import { TechRow } from "@/components/TechRow/TechRow";
             title="Senior Engineer @ Spotify"
             subTitle="Web Experience since August 2022"
           >
-            <div class="pb-6">
-              <p>
-                For the last 5 years, I've been working at Spotify leading the
-                charge on Spotify Payouts, helping get tens of thousands of
-                independent creatives across 180+ markets paid.
-              </p>
-              <p>
-                React + Next.js +{" "}
-                <a target="_blank" href="https://spotify.github.io/apollo/">
-                  Spotify Apollo
-                </a>{" "}
-                + gRPC
-              </p>
-            </div>
+            <p>
+              For the last 5 years, I've been working at Spotify leading the
+              charge on Spotify Payouts, helping get tens of thousands of
+              independent creatives across 180+ markets paid.
+            </p>
+            <TechRow>
+              React + Next.js +{" "}
+              <a target="_blank" href="https://spotify.github.io/apollo/">
+                Spotify Apollo
+              </a>{" "}
+              + gRPC
+            </TechRow>
           </ContentRowDescription>
         </ContentRow>
         <ContentRow>
@@ -97,15 +102,18 @@ import { TechRow } from "@/components/TechRow/TechRow";
               Currently a work in progress. But you can see here a sample of the
               combat system. Come back later to give the play test a try!
             </p>
-            <p>Godot 4 + GDScript</p>
+            <TechRow>Godot 4 + GDScript</TechRow>
           </ContentRowDescription>
         </ContentRow>
         <article id="game-jams">
-          <header>
-            <a href="#game-jams">
-              <h3 class="text-center font-bold text-4xl">Game Jams</h3>
-            </a>
-          </header>
+          <SectionHeader
+            title="Game James"
+            titleLevel="h3"
+            sectionAnchor="#game-jams"
+          >
+            I've also done a few game jams this year to get my feet wet in the
+            world of game development.
+          </SectionHeader>
           <GameJamEntry
             title="Industrial Scale"
             gameJamName="Kenny Jam 2026"
@@ -119,19 +127,20 @@ import { TechRow } from "@/components/TechRow/TechRow";
               platformer. Stack crates on industrial sized scales to get to hard
               to reach areas.
             </p>
-            <p>Godot 4 + GDScript</p>
+            <TechRow>Godot 4 + GDScript</TechRow>
           </GameJamEntry>
           <GameJamEntry
             title="Untitled Tower Defence Game"
             thumbnail="tower-defence-title-card.png"
-            gameJamName="Self Imposed Game Jam - May 2026"
+            gameJamName="Self Imposed Game Jam"
             playLink="https://carsonmakesgames.itch.io/untitled-tower-defense-game"
             playLinkScreenReaderCallout="Play industrial scale on itch.io"
           >
             <p>
-              A play on the genre "tower defense" where you defend a singular
-              tower from an onslaught of enemies. Just a small project I made to
-              challenge myself to see where I could get in just a week of work.
+              A small project I made over the course of a week, to challenge
+              myself to see what I could get done. A play on the genre "tower
+              defense" where you defend a singular tower from an onslaught of
+              enemies.
             </p>
             <TechRow>Godot 4 + GDScript</TechRow>
           </GameJamEntry>
@@ -139,6 +148,8 @@ import { TechRow } from "@/components/TechRow/TechRow";
       </section>
     </div>
 
-    <footer>&copy; Carson McKinstry. All rights reserved.</footer>
+    <footer class="text-center p-6 contain text-lg">
+      &copy; Carson McKinstry. All rights reserved.
+    </footer>
   </body>
 </html>

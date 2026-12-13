@@ -1,7 +1,9 @@
+import type { ReactNode } from "react";
+
 type TechRowProps = {
-  children: string;
+  children: ReactNode;
 };
 
 export const TechRow = ({ children }: TechRowProps) => {
-  return <p>{children}</p>;
+  return <p className="font-semibold text-slate-700">Tech used: {children}</p>;
 };

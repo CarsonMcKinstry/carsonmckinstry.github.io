@@ -15,14 +15,14 @@ export const ContentRowDescription = ({
 }: ContentRowDescriptionProps) => {
   return (
     <div
-      className={cn("col-span-2 sm:col-span-1 space-y-6", className)}
+      className={cn("col-span-2 sm:col-span-1 space-y-3", className)}
       {...props}
     >
       <header className="py-3 space-y-1.5 sm:space-y-3 text-center">
-        <h3 className="text-2xl font-semibold">{title}</h3>
+        <h3 className="text-xl sm:text-2xl font-semibold">{title}</h3>
         <p className="text-slate-700 font-semibold">{subTitle}</p>
       </header>
-      <div className="pb-6">{children}</div>
+      {children}
     </div>
   );
 };
