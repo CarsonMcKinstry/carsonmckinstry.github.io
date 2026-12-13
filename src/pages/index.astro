@@ -9,6 +9,7 @@ import { GameJamEntry } from "@/components/GameJamEntry/GameJamEntry";
 import { TechRow } from "@/components/TechRow/TechRow";
 import { SectionHeader } from "@/components/SectionHeader/SectionHeader";
 import { NavHeader } from "@/components/NavHeader/NavHeader";
+import { Footer } from "@/components/Footer";
 ---
 
 <!doctype html>
@@ -23,7 +24,7 @@ import { NavHeader } from "@/components/NavHeader/NavHeader";
   <body>
     <NavHeader />
     <div class="flex flex-col items-center">
-      <section class="contain p-6 py-36 sm:pb-20 space-y-6 sm:space-y-18 sm:max-w-2/3">
+      <section class="contain p-6 py-16 sm:pb-36 space-y-6 sm:space-y-18 sm:max-w-2/3">
         <div class="flex gap-6 sm:gap-18 items-center">
           <h1 class="text-4xl sm:text-6xl font-extrabold text-right">
             Carson McKinstry
@@ -34,10 +35,15 @@ import { NavHeader } from "@/components/NavHeader/NavHeader";
           </div>
         </div>
         <div class="text-center space-y-6">
-          <p class="text-lg">
-            Software developer based in Germany. <br /> Working on everything
-            from the web to your controller.
-          </p>
+          <div class="space-y-3">
+            <p class="text-lg">
+              Germany based Full Stack Software Developer with 10 YoE in modern
+              web technologies.
+            </p>
+            <p class="text-lg">
+              Working on everything from the web to your controller.
+            </p>
+          </div>
           <p class="pt-4">
             But between you and me, I've got more experience on the web.
           </p>
@@ -102,7 +108,7 @@ import { NavHeader } from "@/components/NavHeader/NavHeader";
         </ContentRow>
         <article id="game-jams">
           <SectionHeader
-            title="Game James"
+            title="Game Jams"
             titleLevel="h3"
             sectionAnchor="#game-jams"
           >
@@ -143,8 +149,6 @@ import { NavHeader } from "@/components/NavHeader/NavHeader";
       </section>
     </div>
 
-    <footer class="text-center p-6 contain text-lg">
-      &copy; Carson McKinstry. All rights reserved.
-    </footer>
+    <Footer />
   </body>
 </html>

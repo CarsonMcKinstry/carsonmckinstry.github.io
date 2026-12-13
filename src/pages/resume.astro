@@ -1,5 +1,6 @@
 ---
 import { NavHeader } from "@/components/NavHeader/NavHeader";
+import { Footer } from "@/components/Footer";
 import "../styles/globals.css";
 import * as resume from "./resume.md";
 const compiled = resume.compiledContent();
@@ -15,11 +16,12 @@ const compiled = resume.compiledContent();
   </head>
   <body>
     <NavHeader />
-    <div class="w-full flex flex-col items-center">
-      <article class="w-full prose sm:prose-lg prose-slate">
+    <div class="w-full flex flex-col items-center pb-24">
+      <article class="prose prose-slate sm:max-w-3/5 px-6">
         <h1>Patrick Carson McKinstry</h1>
         <Fragment set:html={compiled} />
       </article>
     </div>
+    <Footer />
   </body>
 </html>
