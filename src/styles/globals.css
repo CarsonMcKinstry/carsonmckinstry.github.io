@@ -12,3 +12,16 @@ html {
 html {
   scroll-behavior: smooth;
 }
+
+.portrait {
+  .portrait-background {
+    @apply w-full bg-emerald-500 h-3/4 absolute bottom-0 -z-10;
+
+    border-top-left-radius: 100%;
+    border-top-right-radius: 2em;
+  }
+
+  img {
+    @apply brightness-125 contrast-85 saturate-110 drop-shadow-2xl;
+  }
+}

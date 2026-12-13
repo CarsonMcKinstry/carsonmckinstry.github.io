@@ -8,6 +8,7 @@ import {
 import { GameJamEntry } from "@/components/GameJamEntry/GameJamEntry";
 import { TechRow } from "@/components/TechRow/TechRow";
 import { SectionHeader } from "@/components/SectionHeader/SectionHeader";
+import { NavHeader } from "@/components/NavHeader/NavHeader";
 ---
 
 <!doctype html>
@@ -20,21 +21,15 @@ import { SectionHeader } from "@/components/SectionHeader/SectionHeader";
     <link rel="icon" href="/favicon.ico" />
   </head>
   <body class="text-slate-900">
-    <header class="contain p-6 flex justify-between">
-      <div></div>
-      <nav class="flex gap-2">
-        <a href="#projects">Projects</a>
-        <a>Resume</a>
-      </nav>
-    </header>
+    <NavHeader />
     <div class="flex flex-col items-center">
-      <section class="contain p-6 py-36 space-y-6 sm:max-w-2/3">
+      <section class="contain p-6 py-36 sm:pb-20 space-y-6 sm:space-y-18 sm:max-w-2/3">
         <div class="flex gap-6 items-center">
           <h1 class="text-4xl sm:text-6xl font-extrabold text-right">
             Carson McKinstry
           </h1>
-          <div class="rounded-xl overflow-clip relative flex justify-end">
-            <div class="w-full bg-emerald-500 rounded-tl-full rounded-tr-4xl h-3/4 absolute bottom-0 -z-10" />
+          <div class="rounded-xl overflow-clip relative flex justify-end portrait">
+            <div class="portrait-background" />
             <img src="portrait-background-removed.png" alt="" class="" />
           </div>
         </div>
