@@ -5,7 +5,8 @@ export const NavHeader = ({}: NavHeaderProps) => {
     <header className="contain p-6 flex justify-between">
       <div></div>
       <nav className="flex gap-2">
-        <a href="#projects">Projects</a>
+        <a href="/">Home</a>
+        <a href="/#projects">Projects</a>
         <a href="/resume">Resume</a>
       </nav>
     </header>
