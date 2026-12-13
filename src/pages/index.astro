@@ -1,6 +1,12 @@
 ---
 import "../styles/globals.css";
-import { ExternalLinkIcon } from "lucide-react";
+import {
+  ContentRow,
+  ContentRowContent,
+  ContentRowDescription,
+} from "@/components/ContentRow/ContentRow";
+import { GameJamEntry } from "@/components/GameJamEntry/GameJamEntry";
+import { TechRow } from "@/components/TechRow/TechRow";
 ---
 
 <!doctype html>
@@ -12,121 +18,127 @@ import { ExternalLinkIcon } from "lucide-react";
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
   </head>
-  <body>
-    <header>
-      <a href="#projects">Projects</a>
-      <a>Resume</a>
+  <body class="text-slate-900">
+    <header class="contain p-6 flex justify-between">
+      <div></div>
+      <nav class="flex gap-2">
+        <a href="#projects">Projects</a>
+        <a>Resume</a>
+      </nav>
     </header>
-    <section>
-      <div>
-        <h1>
-          Hi there! <br /> I'm Carson
-        </h1>
-        <img src="portrait.jpg" alt="" />
-      </div>
-      <p>
-        All-purpose software developer based in Germany. Working on everything
-        from the web to your controller.
-      </p>
-      <p>But between you and me, I've got more experience on the web.</p>
-    </section>
-    <section>
-      <h2>What I've been doing</h2>
-      <div>
-        <article>
-          <header>
-            <h3>Senior Engineer @ Spotify</h3>
-            <p>Web Experience</p>
-          </header>
-          <div>
-            <p>
-              For the last 5 years, I've been working at Spotify leading the
-              charge on Spotify Payouts, helping get tens of thousands of
-              independent creatives across 180+ markets paid.
-            </p>
-            <p>
-              React + Next.js +{" "}
-              <a target="_blank" href="https://spotify.github.io/apollo/">
-                Spotify Apollo
-              </a>{" "}
-              + gRPC
-            </p>
+    <div class="flex flex-col items-center">
+      <section class="contain p-6 py-36 space-y-6 sm:max-w-2/3">
+        <div class="flex gap-6 items-center">
+          <h1 class="text-4xl sm:text-6xl font-extrabold text-right">
+            Carson McKinstry
+          </h1>
+          <div class="rounded-xl overflow-clip relative flex justify-end">
+            <div class="w-full bg-emerald-500 rounded-tl-full rounded-tr-4xl h-3/4 absolute bottom-0 -z-10" />
+            <img src="portrait-background-removed.png" alt="" class="" />
           </div>
-        </article>
-        <img src="spotify-payouts.png" />
-      </div>
-      <article>
-        <video controls>
-          <source src="untitled-tactics.mp4" type="video/mp4" />
-        </video>
-        <header>
-          <h3>Untitled Tactical RPG</h3>
-          <p>Game Dev side project</p>
-        </header>
-        <div>
-          <p>
-            A turn-based, tactical RPG inspired by the GBA era of Fire Emblem.
-          </p>
-          <p>
-            Currently a work in progress. Come back later to give the play test
-            a try!
-          </p>
-          <p>Godot 4 + GDScript</p>
         </div>
-      </article>
-      <article>
-        <header>
-          <h3>Game Jams</h3>
-        </header>
-        <section>
-          <img src="industrial-scale-thumbnail.png" alt="" />
-          <header>
-            <h4>Industrial Scale</h4>
-            <p>
-              <a href="https://itch.io/jam/kenney-jam-2026" target="_blank">
-                Kenny Jam 2026
-              </a>{" "}
-              Entry{" "}
-              <a
-                href="https://carsonmakesgames.itch.io/industrial-scale"
-                target="_blank"
-              >
-                <span class="sr-only">Play industrial scale on itch.io</span>
-                <ExternalLinkIcon />
-              </a>
-            </p>
-          </header>
-          <p>
-            Hop your way through an industrial landscape in this physics based
-            platformer. Stack crates on industrial sized scales to get to hard
-            to reach areas.
+        <div class="text-center">
+          <p class="text-lg">
+            Software developer based in Germany. <br /> Working on everything
+            from the web to your controller.
           </p>
-          <p>Godot 4 + GDScript</p>
-        </section>
-        <section>
-          <img src="tower-defence-title-card.png" alt="" />
-          <header>
-            <h4>Untitled Tower Defence Game</h4>
-            <p>
-              Self Imposed Game Jam - May 2026{" "}
-              <a
-                href="https://carsonmakesgames.itch.io/untitled-tower-defense-game"
-                target="_blank"
-              >
-                <span class="sr-only">Play industrial scale on itch.io</span>
-                <ExternalLinkIcon />
-              </a>
-            </p>
-          </header>
-          <p>
-            A play on the genre "tower defense" where you defend a singular
-            tower from an onslaught of enemies. Just a small project I made to
-            challenge myself to see where I could get in just a week of work.
+          <p class="pt-4">
+            But between you and me, I've got more experience on the web.
           </p>
-          <p>Godot 4 + GDScript</p>
-        </section>
-      </article>
-    </section>
+        </div>
+      </section>
+    </div>
+    <div class="flex flex-col items-center">
+      <section
+        id="projects"
+        class="p-6 sm:max-w-2/3 py-24 sm:py-36 space-y-6 contain"
+      >
+        <a href="#projects">
+          <h2 class="text-center font-bold text-4xl">What I've been up to</h2>
+        </a>
+        <ContentRow>
+          <ContentRowContent>
+            <img src="spotify-payouts.png" />
+          </ContentRowContent>
+          <ContentRowDescription
+            title="Senior Engineer @ Spotify"
+            subTitle="Web Experience since August 2022"
+          >
+            <div class="pb-6">
+              <p>
+                For the last 5 years, I've been working at Spotify leading the
+                charge on Spotify Payouts, helping get tens of thousands of
+                independent creatives across 180+ markets paid.
+              </p>
+              <p>
+                React + Next.js +{" "}
+                <a target="_blank" href="https://spotify.github.io/apollo/">
+                  Spotify Apollo
+                </a>{" "}
+                + gRPC
+              </p>
+            </div>
+          </ContentRowDescription>
+        </ContentRow>
+        <ContentRow>
+          <ContentRowContent className="sm:order-1">
+            <video controls class="aspect-video">
+              <source src="untitled-tactics.mp4" type="video/mp4" />
+            </video>
+          </ContentRowContent>
+          <ContentRowDescription
+            title="Untitled Tactical RPG"
+            subTitle="Game Dev side project"
+          >
+            <p>
+              A turn-based, tactical RPG inspired by the GBA era of Fire Emblem.
+            </p>
+            <p>
+              Currently a work in progress. But you can see here a sample of the
+              combat system. Come back later to give the play test a try!
+            </p>
+            <p>Godot 4 + GDScript</p>
+          </ContentRowDescription>
+        </ContentRow>
+        <article id="game-jams">
+          <header>
+            <a href="#game-jams">
+              <h3 class="text-center font-bold text-4xl">Game Jams</h3>
+            </a>
+          </header>
+          <GameJamEntry
+            title="Industrial Scale"
+            gameJamName="Kenny Jam 2026"
+            gameJamLink="https://itch.io/jam/kenney-jam-2026"
+            thumbnail="industrial-scale-thumbnail.png"
+            playLink="https://carsonmakesgames.itch.io/industrial-scale"
+            playLinkScreenReaderCallout="Play industrial scale on itch.io"
+          >
+            <p>
+              Hop your way through an industrial landscape in this physics based
+              platformer. Stack crates on industrial sized scales to get to hard
+              to reach areas.
+            </p>
+            <p>Godot 4 + GDScript</p>
+          </GameJamEntry>
+          <GameJamEntry
+            title="Untitled Tower Defence Game"
+            thumbnail="tower-defence-title-card.png"
+            gameJamName="Self Imposed Game Jam - May 2026"
+            playLink="https://carsonmakesgames.itch.io/untitled-tower-defense-game"
+            playLinkScreenReaderCallout="Play industrial scale on itch.io"
+          >
+            <p>
+              A play on the genre "tower defense" where you defend a singular
+              tower from an onslaught of enemies. Just a small project I made to
+              challenge myself to see where I could get in just a week of work.
+            </p>
+            <TechRow>Godot 4 + GDScript</TechRow>
+          </GameJamEntry>
+        </article>
+      </section>
+    </div>
+
     <footer>&copy; Carson McKinstry. All rights reserved.</footer>
   </body>
 </html>
