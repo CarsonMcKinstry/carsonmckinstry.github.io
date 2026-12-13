@@ -3,7 +3,6 @@
 import react from '@astrojs/react';
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
-import prosePlugin from '@tailwindcss/typography';
 
 // https://astro.build/config
 export default defineConfig({
@@ -14,8 +13,11 @@ export default defineConfig({
 	site: "https://carsonmckinstry.github.io",
 	vite: {
 		plugins: [
-			tailwindcss(),
-			prosePlugin
+			tailwindcss({
+				optimize: {
+					minify: true
+				}
+			}),
 		]
 	}
 });
